@@ -1,0 +1,7 @@
+transformers>=4.45
+datasets>=2.20
+sentencepiece
+accelerate
+torch
+sacrebleu[ja]>=2.4
+pandas
